@@ -79,6 +79,26 @@
           "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/oakwood-manor/images/poi-08.jpg"
         }
       ]
+    },
+    {
+      "id": "rusticus-video-trail",
+      "name": "Testing Video Trail",
+      "description": "A trail to test the video",
+      "active": true,
+      "pois": [
+        {
+          "id": "TRL-01",
+          "title": "Video Place",
+          "summary": "A place with video",
+          "durationLabel": "",
+          "videoUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/videos/trl-01-1796917965537-cax5au.mp4",
+          "videoBytes": 1577606,
+          "audioUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/audios/trl-01-1796917968106-7pnoet.mp3",
+          "audioBytes": 77517,
+          "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/images/trl-01-1796917969820-iqlhfk.jpg",
+          "imageBytes": 113441
+        }
+      ]
     }
   ]
 }
