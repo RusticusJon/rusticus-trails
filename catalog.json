@@ -99,6 +99,28 @@
           "imageBytes": 113441
         }
       ]
+    },
+    {
+      "id": "rusticus-gps-test",
+      "name": "Testing GPS Trail",
+      "description": "A trail to test the GPS function",
+      "active": false,
+      "triggerMode": "gps",
+      "pois": [
+        {
+          "id": "TRL-01",
+          "title": "New stop",
+          "summary": "",
+          "durationLabel": "",
+          "videoUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/videos/trl-01-1796922579606-3os3ne.mp4",
+          "videoBytes": 1577606,
+          "audioUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/audios/trl-01-1796922584865-vgxguj.mp3",
+          "audioBytes": 77517,
+          "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/images/trl-01-1796922588888-q6vbhr.jpg",
+          "imageBytes": 113441
+        }
+      ],
+      "defaultRadiusMeters": 10
     }
   ]
 }
