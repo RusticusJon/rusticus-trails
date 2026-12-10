@@ -104,7 +104,7 @@
       "id": "rusticus-gps-test",
       "name": "Testing GPS Trail",
       "description": "A trail to test the GPS function",
-      "active": false,
+      "active": true,
       "triggerMode": "gps",
       "pois": [
         {
@@ -117,7 +117,9 @@
           "audioUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/audios/trl-01-1796922584865-vgxguj.mp3",
           "audioBytes": 77517,
           "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/images/trl-01-1796922588888-q6vbhr.jpg",
-          "imageBytes": 113441
+          "imageBytes": 113441,
+          "latitude": 54.051498158246076,
+          "longitude": -0.47670085667819745
         }
       ],
       "defaultRadiusMeters": 10
