@@ -122,7 +122,13 @@
           "imageBytes": 134628
         }
       ],
-      "defaultRadiusMeters": 10
+      "defaultRadiusMeters": 10,
+      "dates": [
+        {
+          "from": "2026-12-14",
+          "until": "2026-12-31"
+        }
+      ]
     }
   ]
 }
