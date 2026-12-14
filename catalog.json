@@ -98,6 +98,12 @@
           "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/images/trl-01-1797253601967-g5yx0f.jpg",
           "imageBytes": 134628
         }
+      ],
+      "dates": [
+        {
+          "from": "2026-12-14",
+          "until": "2026-12-31"
+        }
       ]
     },
     {
