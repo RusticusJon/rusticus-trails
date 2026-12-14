@@ -120,6 +120,20 @@
           "imageBytes": 113441,
           "latitude": 54.051498158246076,
           "longitude": -0.47670085667819745
+        },
+        {
+          "id": "TRL-02",
+          "title": "Horsehair Jack",
+          "summary": "Angela Antrim’s book says Jack stole the horsehair from farm lads on the Wolds farms – If you were\na plough boy out on the Wolds the last Ranger you would want to see trudging down the farm track\nwas Horsehair Jack, named so because the lad’s much coveted collection of horsehair was probably\nvery unsafe!",
+          "durationLabel": "",
+          "latitude": 54.00359740528961,
+          "longitude": -0.4330171617362309,
+          "videoUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/videos/trl-02-1797253056234-d3s3r3.mp4",
+          "videoBytes": 1426764,
+          "audioUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/audios/trl-02-1797253058071-8abavo.mp3",
+          "audioBytes": 77517,
+          "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-gps-test/images/trl-02-1797253059675-oewln6.jpg",
+          "imageBytes": 134628
         }
       ],
       "defaultRadiusMeters": 10
