@@ -102,7 +102,7 @@
     },
     {
       "id": "rusticus-gps-test",
-      "name": "Horsehair Jack Demo",
+      "name": "Horsehair Jack GPS Demo",
       "description": "A trail to demo the GPS function",
       "active": true,
       "triggerMode": "gps",
