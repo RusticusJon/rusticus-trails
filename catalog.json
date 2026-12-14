@@ -82,21 +82,21 @@
     },
     {
       "id": "rusticus-video-trail",
-      "name": "Testing Video Trail",
-      "description": "A trail to test the video",
+      "name": "Horsehair Jack QR codes",
+      "description": "A trail to demo the app using scanning of QR codes",
       "active": true,
       "pois": [
         {
           "id": "TRL-01",
-          "title": "Video Place",
-          "summary": "A place with video",
+          "title": "Jack Trod's Stable",
+          "summary": "The place where Jack would often rest his head at night.",
           "durationLabel": "",
-          "videoUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/videos/trl-01-1796917965537-cax5au.mp4",
-          "videoBytes": 1577606,
-          "audioUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/audios/trl-01-1796917968106-7pnoet.mp3",
+          "videoUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/videos/trl-01-1797253598020-kld7f3.mp4",
+          "videoBytes": 1426764,
+          "audioUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/audios/trl-01-1797253600404-a4t3i3.mp3",
           "audioBytes": 77517,
-          "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/images/trl-01-1796917969820-iqlhfk.jpg",
-          "imageBytes": 113441
+          "imageUrl": "https://raw.githubusercontent.com/RusticusJon/rusticus-trails/main/trails/rusticus-video-trail/images/trl-01-1797253601967-g5yx0f.jpg",
+          "imageBytes": 134628
         }
       ]
     },
