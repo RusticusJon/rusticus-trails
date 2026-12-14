@@ -82,7 +82,7 @@
     },
     {
       "id": "rusticus-video-trail",
-      "name": "Horsehair Jack QR codes",
+      "name": "Horsehair Jack QR codes Demo",
       "description": "A trail to demo the app using scanning of QR codes",
       "active": true,
       "pois": [
